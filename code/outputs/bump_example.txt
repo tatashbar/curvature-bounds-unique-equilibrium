@@ -1,0 +1,9 @@
+r_v > 2 exactly for x in (0.928565, 1.07693)
+r_v - 1.5 at x = 0.8 and 1.25: 7.098e-5, 7.098e-5
+roots q: ['0.789087', '1.0', '1.25325']
+  q=0.789087: agent 1 consumption of good 2 = 1.12229, r_v there = 1.6047
+  q=1.0: agent 1 consumption of good 2 = 1.0, r_v there = 3.0
+  q=1.25325: agent 1 consumption of good 2 = 0.895594, r_v there = 1.6318
+  certified sign z2 at q(1-1e-6), q(1+1e-6): 1 -1
+  certified sign z2 at q(1-1e-6), q(1+1e-6): -1 1
+  certified sign z2 at q(1-1e-6), q(1+1e-6): 1 -1

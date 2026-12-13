@@ -1,0 +1,11 @@
+{
+  "description": "Parameters of the interior four-good economies of Section 6 and Appendix C. Goods are numbered 0 to 3; good 0 has bound p, goods 1 to 3 have bound q. A and B are the masses (totals of curvature-weighted expenditure) of the agents of types A and B; type C has mass 1 - A - B; alpha, beta, gamma are the weights of the family. The values of A, B, alpha, beta, gamma are those of the critical point of the family at p, printed by family_threshold.py and rounded to 14 significant digits; q is the critical value q_fam(p) plus 2/10^6, rounded to 10 decimals. All numbers are exact decimals or rationals written as strings.",
+  "points": [
+    {"p": "3", "q": "1.4959073158", "A": "0.87619650407996", "B": "0.099606638776791",
+     "alpha": "0.74785047327237", "beta": "0.25214952672763", "gamma": "0.79540237083596"},
+    {"p": "4", "q": "1.3266115106", "A": "0.88566999955855", "B": "0.093473566426326",
+     "alpha": "0.75479153420899", "beta": "0.24520846579101", "gamma": "0.73758667787076"},
+    {"p": "6", "q": "1.1914902009", "A": "0.90279329415451", "B": "0.082608893914599",
+     "alpha": "0.76775683852509", "beta": "0.23224316147491", "gamma": "0.66348320668943"}
+  ]
+}

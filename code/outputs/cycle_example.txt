@@ -1,0 +1,21 @@
+lim_{delta->0} y^T K y at y = (0,1,2): -(R - 2)/R  [= (1/2 - 1/R)(1 + 1 - 4)]
+lim det K-hat: (R - 1)/R**2 ; (1-b1)(1-b2)(1-b3) + b1 b2 b3 = (R - 1)/R**2
+limit K-hat: [[(R - 2)/R, 1/R], [-(R - 1)/R, 0]]
+diagonal of K-hat for delta > 0: [(R*delta + R - delta - 2)/(R*delta + R - delta), delta*(R - 1)*(delta + 2)/((R + delta)*(R*delta + R - delta))]
+K-hat_22 for delta > 0, R = 2 + P: numerator and denominator have only nonnegative coefficients in (P, delta): True, True ; numerator nonzero at P = 0: True
+K-hat_33 for delta > 0, R = 2 + P: numerator and denominator have only nonnegative coefficients in (P, delta): True, True ; numerator nonzero at P = 0: True
+det K-hat for delta > 0, R = 2 + P: numerator and denominator have only nonnegative coefficients in (P, delta): True, True ; numerator nonzero at P = 0: True
+
+exact values:
+R=3 delta=1/10: diag K-hat = (0.375, 0.0423387), y^T K y = -0.205645, det K-hat = 0.230721, x = 0.521728, P K-hat + K-hat^T P positive definite: True (det 3.100e-02)
+R=3 delta=1/1000: diag K-hat = (0.333777, 0.000444222), y^T K y = -0.332001, det K-hat = 0.222296, x = 0.500167, P K-hat + K-hat^T P positive definite: True (det 2.964e-04)
+R=3 delta=1/1000000: diag K-hat = (0.333334, 4.44444e-07), y^T K y = -0.333332, det K-hat = 0.222222, x = 0.5, P K-hat + K-hat^T P positive definite: True (det 2.963e-07)
+R=3 limit K-hat = [[1/3, 1/3], [-2/3, 0]] ; max over x > 0 of det(P K-hat + K-hat^T P) = [0] (at x = [1/2])
+R=6 delta=1/10: diag K-hat = (0.692308, 0.0264817), y^T K y = -0.586381, det K-hat = 0.148511, x = 0.233031, P K-hat + K-hat^T P positive definite: True (det 1.521e-02)
+R=6 delta=1/1000: diag K-hat = (0.666944, 0.000277639), y^T K y = -0.665834, det K-hat = 0.138982, x = 0.200333, P K-hat + K-hat^T P positive definite: True (det 1.482e-04)
+R=6 delta=1/1000000: diag K-hat = (0.666667, 2.77778e-07), y^T K y = -0.666666, det K-hat = 0.138889, x = 0.2, P K-hat + K-hat^T P positive definite: True (det 1.481e-07)
+R=6 limit K-hat = [[2/3, 1/6], [-5/6, 0]] ; max over x > 0 of det(P K-hat + K-hat^T P) = [0] (at x = [1/5])
+
+interior version, third-good share theta = 10^-9:
+R=3 delta=1/1000: y^T K y = -0.332001, det K-hat = 0.222296, diag K-hat = (0.333777, 0.000444223)
+R=6 delta=1/1000: y^T K y = -0.665834, det K-hat = 0.138982, diag K-hat = (0.666944, 0.00027764)

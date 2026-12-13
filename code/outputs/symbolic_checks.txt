@@ -1,0 +1,13 @@
+Jacobian lemma, D Dx D = -K_i (n=2): True
+Jacobian lemma, D Dx D = -K_i (n=3): True
+Jacobian lemma, D Dx D = -K_i (n=4): True
+K22 = w(a1+T2): True
+phi^(2) formula: True
+phi^(1) formula: True
+rho - 1/r2 = e2*r1*(r2 - 1)/(r2*(e1*r2 + e2*r1))
+necessity construction, K22 formula: True
+limit of K22/S: (-S*r*s + S*r + S*s)/(S*r*s)
+key inequality identities n=2: [(True, True), (True, True)]
+key inequality identities n=3: [(True, True), (True, True), (True, True)]
+key inequality identities n=4: [(True, True), (True, True), (True, True), (True, True)]
+shift invariance n=3: True

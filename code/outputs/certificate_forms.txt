@@ -1,0 +1,53 @@
+===== case1 (s extreme)
+k=s S={}: matches table: True
+k=s S={a}: matches table: True
+k=s S={b}: matches table: True
+k=s S={a,b}: matches table: True
+k=a S={}: matches table: True
+k=a S={s}: matches table: True
+k=a S={b}: matches table: True
+k=a S={s,b}: matches table: True
+k=b S={}: matches table: True
+k=b S={s}: matches table: True
+k=b S={a}: matches table: True
+k=b S={s,a}: matches table: True
+===== case2 (s middle)
+k=s S={}: matches table: True
+k=s S={a}: matches table: True
+k=s S={b}: matches table: True
+k=s S={a,b}: matches table: True
+k=a S={}: matches table: True
+k=a S={s}: matches table: True
+k=a S={b}: matches table: True
+k=a S={s,b}: matches table: True
+k=b S={}: matches table: True
+k=b S={s}: matches table: True
+k=b S={a}: matches table: True
+k=b S={s,a}: matches table: True
+ALL 24 FORMS MATCH TABLE: True
+
+Coefficients (times (p-1)^2), with p = 2+P:
+('case1 (s extreme)', 0, ()) {'w_a*w_s': (P + 1)*(t - 1)*(-P + t - 1), 'w_b*w_s': (P + 1)**2, 'w_a*w_b': t**2*(P + 1)}
+('case1 (s extreme)', 0, (1,)) {'w_a**2': (t - 1)*(-P + t - 1), 'w_b*w_s': (P + 1)**2, 'w_a*w_b': P + 1}
+('case1 (s extreme)', 0, (2,)) {'w_b**2': P + 1, 'w_a*w_s': (P + 1)*(t - 1)*(-P + t - 1), 'w_a*w_b': P*t**2 - P*t + P + t**2 - 2*t + 1}
+('case1 (s extreme)', 0, (1, 2)) {'w_a**2': (t - 1)*(-P + t - 1), 'w_b**2': P + 1, 'w_a*w_b': -P*t + 2*P - 2*t + 2}
+('case1 (s extreme)', 1, ()) {'w_a*w_s': (P + 1)*(t - 1)*(-P + t - 1), 'w_b*w_s': (P + 1)**2, 'w_a*w_b': t**2*(P + 1)}
+('case1 (s extreme)', 1, (0,)) {'w_s**2': (P + 1)**2*(t - 1)*(-P + t - 1), 'w_b*w_s': t**2*(P + 1)**2, 'w_a*w_b': t**2*(P + 1)}
+('case1 (s extreme)', 1, (2,)) {'w_b**2': t**2*(P + 1), 'w_a*w_s': (P + 1)*(t - 1)*(-P + t - 1), 'w_b*w_s': (P + 1)*(t - 1)*(-P + t - 1), 'w_a*w_b': P*t**2}
+('case1 (s extreme)', 1, (0, 2)) {'w_s**2': (P + 1)**2*(t - 1)*(-P + t - 1), 'w_b**2': t**2*(P + 1), 'w_b*w_s': t*(P + 1)*(P + 2)*(t - 1), 'w_a*w_b': P*t**2}
+('case1 (s extreme)', 2, ()) {'w_a*w_s': (P + 1)*(t - 1)*(-P + t - 1), 'w_b*w_s': (P + 1)**2, 'w_a*w_b': t**2*(P + 1)}
+('case1 (s extreme)', 2, (0,)) {'w_s**2': (P + 1)**3, 'w_a*w_s': t**2*(P + 1), 'w_a*w_b': t**2*(P + 1)}
+('case1 (s extreme)', 2, (1,)) {'w_a**2': t**2, 'w_a*w_s': (P + 1)**2, 'w_b*w_s': (P + 1)**2}
+('case1 (s extreme)', 2, (0, 1)) {'w_s**2': (P + 1)**3, 'w_a**2': t**2, 'w_a*w_s': t*(P + 1)*(P + 2)}
+('case2 (s middle)', 0, ()) {'w_a*w_s': (P + 1)**2*(t - 1)**2, 'w_b*w_s': t**2*(P + 1)**2, 'w_a*w_b': (P + 1)**2}
+('case2 (s middle)', 0, (1,)) {'w_a**2': (P + 1)*(t - 1)**2, 'w_b*w_s': t**2*(P + 1)**2, 'w_a*w_b': t*(P + 1)*(P + t)}
+('case2 (s middle)', 0, (2,)) {'w_b**2': t**2*(P + 1), 'w_a*w_s': (P + 1)**2*(t - 1)**2, 'w_a*w_b': (P + 1)*(t - 1)*(-P + t - 1)}
+('case2 (s middle)', 0, (1, 2)) {'w_a**2': (P + 1)*(t - 1)**2, 'w_b**2': t**2*(P + 1), 'w_a*w_b': 2*t*(P + 1)*(t - 1)}
+('case2 (s middle)', 1, ()) {'w_a*w_s': (P + 1)**2*(t - 1)**2, 'w_b*w_s': t**2*(P + 1)**2, 'w_a*w_b': (P + 1)**2}
+('case2 (s middle)', 1, (0,)) {'w_s**2': (P + 1)**3*(t - 1)**2, 'w_b*w_s': -(P + 1)**2*(P*t - P - 1), 'w_a*w_b': (P + 1)**2}
+('case2 (s middle)', 1, (2,)) {'w_b**2': -(P + 1)*(P*t - P - 1), 'w_a*w_s': (P + 1)**2*(t - 1)**2, 'w_b*w_s': (P + 1)**2*(t - 1)**2, 'w_a*w_b': -P*(P + 1)*(t - 1)}
+('case2 (s middle)', 1, (0, 2)) {'w_s**2': (P + 1)**3*(t - 1)**2, 'w_b**2': -(P + 1)*(P*t - P - 1), 'w_b*w_s': -(P + 1)**2*(P + 2)*(t - 1), 'w_a*w_b': -P*(P + 1)*(t - 1)}
+('case2 (s middle)', 2, ()) {'w_a*w_s': (P + 1)**2*(t - 1)**2, 'w_b*w_s': t**2*(P + 1)**2, 'w_a*w_b': (P + 1)**2}
+('case2 (s middle)', 2, (0,)) {'w_s**2': t**2*(P + 1)**3, 'w_a*w_s': (P + 1)**2*(P*t + 1), 'w_a*w_b': (P + 1)**2}
+('case2 (s middle)', 2, (1,)) {'w_a**2': (P + 1)*(P*t + 1), 'w_a*w_s': t**2*(P + 1)**2, 'w_b*w_s': t**2*(P + 1)**2, 'w_a*w_b': P*t*(P + 1)}
+('case2 (s middle)', 2, (0, 1)) {'w_s**2': t**2*(P + 1)**3, 'w_a**2': (P + 1)*(P*t + 1), 'w_a*w_s': t*(P + 1)**2*(P + 2), 'w_a*w_b': P*t*(P + 1)}

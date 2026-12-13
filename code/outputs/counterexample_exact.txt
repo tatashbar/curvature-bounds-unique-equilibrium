@@ -1,0 +1,25 @@
+Bounds: max RRA good 1 = 6 ; max RRA goods 2-4 = 239/200
+1/6 + 200/239 - 1 = 5/1434 = 0.003486750348675035  ; 2*200/239 - 1 = 161/239 = 0.6736401673640168
+min RRA = 1/100 (all > 0: CRRA components with u' > 0, u'' < 0, Inada)
+aggregate excess demand at p = 1 (exact): ['0', '0', '0', '0']
+each good owned by some agent: True
+
+Table 1 (rounded): endowment, consumption, RRA, spending shares
+1 endowment 33.002 of good 1  x = ['1.0001e-08', '1.1951e-06', '25.668', '7.3338']  r = ['1/100', '239/200', '239/200', '239/200']  spending shares = ['0.0000', '0.0000', '0.7778', '0.2222']
+2 endowment 3.9706 of good 1  x = ['9.9987e-09', '0.88235', '1.1948e-06', '3.0882']  r = ['1/100', '239/200', '239/200', '239/200']  spending shares = ['0.0000', '0.2222', '0.0000', '0.7778']
+3 endowment 2.4513 of good 3  x = ['2.2293', '0.222', '1.0006e-08', '1.1957e-06']  r = ['6', '239/200', '1/100', '239/200']  spending shares = ['0.9094', '0.0906', '0.0000', '0.0000']
+4 endowment 4.1732 of good 2  x = ['1.1044', '3.0687', '3.7045e-05', '3.7045e-05']  r = ['6', '1/100', '239/200', '239/200']  spending shares = ['0.2647', '0.7353', '0.0000', '0.0000']
+5 endowment 8.4e-06 of good 2  x = ['6e-06', '1e-08', '1.195e-06', '1.195e-06']  r = ['6', '1/100', '239/200', '239/200']  spending shares = ['0.7143', '0.0012', '0.1423', '0.1423']
+6 endowment 26.175 of good 3  x = ['23.217', '3.585e-05', '2.9573', '3.585e-05']  r = ['6', '239/200', '1/100', '239/200']  spending shares = ['0.8870', '0.0000', '0.1130', '0.0000']
+7 endowment 20.818 of good 4  x = ['10.422', '0.00012428', '0.00012428', '10.396']  r = ['6', '239/200', '239/200', '1/100']  spending shares = ['0.5006', '0.0000', '0.0000', '0.4994']
+
+K 1 = 0: True ; 1^T K = 0: True
+det K-hat (numeraire good 1), exact rational, = -3.846005781036021e-03
+  numeraire 1: det = -3.846005781036021e-03 ; equal to the value above: True
+  numeraire 2: det = -3.846005781036021e-03 ; equal to the value above: True
+  numeraire 3: det = -3.846005781036021e-03 ; equal to the value above: True
+  numeraire 4: det = -3.846005781036021e-03 ; equal to the value above: True
+det K-hat / det S-hat = -1.250606e-04
+eigenvalues of K-hat: [-1.11980203e-03  5.91444718e-01  5.80703610e+00]
+nearly null direction y (good 1 = 0, scaled so that its largest entry in absolute value is -1): [ 0.     -1.     -0.0332  0.2012]
+diagonal of K: ['7.66554', '0.0485297', '5.63994', '0.708888']

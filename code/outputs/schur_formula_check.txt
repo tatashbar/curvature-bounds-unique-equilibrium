@@ -1,0 +1,16 @@
+N = 7 agents; s_0 = sum_i 1/A_i (before adding goods) = 2.500021e+05
+m = 1 added goods: N/(m s_0) = 2.8000e-05
+   eps=1/10         N - m eps s > 0; det K-hat = +1.908029e-01; first form equal: True; second form equal: True
+   eps=1/1000       N - m eps s > 0; det K-hat = -4.864484e-06; first form equal: True; second form equal: True
+   eps=1/1000000    N - m eps s > 0; det K-hat = -2.613161e-08; first form equal: True; second form equal: True
+   eps=1/100000000  N - m eps s > 0; det K-hat = -2.691223e-10; first form equal: True; second form equal: True
+m = 2 added goods: N/(m s_0) = 1.4000e-05
+   eps=1/10         N - m eps s > 0; det K-hat = +2.835287e-01; first form equal: True; second form equal: True
+   eps=1/1000       N - m eps s > 0; det K-hat = +9.364545e-08; first form equal: True; second form equal: True
+   eps=1/1000000    N - m eps s > 0; det K-hat = -1.791902e-13; first form equal: True; second form equal: True
+   eps=1/100000000  N - m eps s > 0; det K-hat = -1.883173e-17; first form equal: True; second form equal: True
+m = 3 added goods: N/(m s_0) = 9.3333e-06
+   eps=1/10         N - m eps s > 0; det K-hat = +3.132846e-01; first form equal: True; second form equal: True
+   eps=1/1000       N - m eps s > 0; det K-hat = +1.550268e-09; first form equal: True; second form equal: True
+   eps=1/1000000    N - m eps s > 0; det K-hat = -1.235421e-18; first form equal: True; second form equal: True
+   eps=1/100000000  N - m eps s > 0; det K-hat = -1.317745e-24; first form equal: True; second form equal: True

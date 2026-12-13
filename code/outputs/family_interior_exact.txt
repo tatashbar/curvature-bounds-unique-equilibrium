@@ -1,0 +1,38 @@
+
+=== p = 3, q = 1.4959073158 ; p/(p-1) = 3/2 ; relative gap (p/(p-1) - q)/(p/(p-1)) = 0.272846 percent
+  construction I  eps=1/10000000: shares>0 True, RRA within bounds True, masses>0 True, goods owned True, markets clear True, K1=0 and 1^T K=0 True
+      masses of D_1, D_2, D_3: 1.499222e+05, 3.050232e+06, 1.473086e+06
+      det K-hat (exact rational) = -2.2655e-10 ; negative: True
+      CRRA realization: max |z(1)| = 2.82e-131 ; det of -(Dz)-hat by finite differences = -2.26552205967e-10 ; relative difference 4.43e-73
+  construction II eps=1/100000000: shares>0 True, RRA within bounds True, masses>0 True, goods owned True, markets clear True, K1=0 and 1^T K=0 True
+      masses of D_1, D_2, D_3: 1.499218e+06, 3.050233e+07, 1.473087e+07
+      det K-hat (exact rational) = -8.3038e-10 ; negative: True
+  construction II eps=1/1000000000: shares>0 True, RRA within bounds True, masses>0 True, goods owned True, markets clear True, K1=0 and 1^T K=0 True
+      masses of D_1, D_2, D_3: 1.499218e+07, 3.050233e+08, 1.473087e+08
+      det K-hat (exact rational) = -8.9011e-10 ; negative: True
+
+=== p = 4, q = 1.3266115106 ; p/(p-1) = 4/3 ; relative gap (p/(p-1) - q)/(p/(p-1)) = 0.504137 percent
+  construction I  eps=1/10000000: shares>0 True, RRA within bounds True, masses>0 True, goods owned True, markets clear True, K1=0 and 1^T K=0 True
+      masses of D_1, D_2, D_3: 9.416819e+04, 2.045101e+06, 9.542542e+05
+      det K-hat (exact rational) = -2.5465e-10 ; negative: True
+      CRRA realization: max |z(1)| = 1.13e-131 ; det of -(Dz)-hat by finite differences = -2.54651180963e-10 ; relative difference 1.33e-73
+  construction II eps=1/100000000: shares>0 True, RRA within bounds True, masses>0 True, goods owned True, markets clear True, K1=0 and 1^T K=0 True
+      masses of D_1, D_2, D_3: 9.416791e+05, 2.045101e+07, 9.542543e+06
+      det K-hat (exact rational) = -4.7746e-10 ; negative: True
+  construction II eps=1/1000000000: shares>0 True, RRA within bounds True, masses>0 True, goods owned True, markets clear True, K1=0 and 1^T K=0 True
+      masses of D_1, D_2, D_3: 9.416791e+06, 2.045101e+08, 9.542543e+07
+      det K-hat (exact rational) = -4.9911e-10 ; negative: True
+
+=== p = 6, q = 1.1914902009 ; p/(p-1) = 6/5 ; relative gap (p/(p-1) - q)/(p/(p-1)) = 0.709150 percent
+  construction I  eps=1/10000000: shares>0 True, RRA within bounds True, masses>0 True, goods owned True, markets clear True, K1=0 and 1^T K=0 True
+      masses of D_1, D_2, D_3: 4.785391e+04, 1.269811e+06, 5.423089e+05
+      det K-hat (exact rational) = -1.4491e-10 ; negative: True
+      CRRA realization: max |z(1)| = 6.68e-132 ; det of -(Dz)-hat by finite differences = -1.44906388783e-10 ; relative difference 6.2e-74
+  construction II eps=1/100000000: shares>0 True, RRA within bounds True, masses>0 True, goods owned True, markets clear True, K1=0 and 1^T K=0 True
+      masses of D_1, D_2, D_3: 4.785374e+05, 1.269812e+07, 5.423090e+06
+      det K-hat (exact rational) = -2.0899e-10 ; negative: True
+  construction II eps=1/1000000000: shares>0 True, RRA within bounds True, masses>0 True, goods owned True, markets clear True, K1=0 and 1^T K=0 True
+      masses of D_1, D_2, D_3: 4.785374e+06, 1.269812e+08, 5.423090e+07
+      det K-hat (exact rational) = -2.1502e-10 ; negative: True
+
+all economies satisfy the assumptions and have det K-hat < 0: True

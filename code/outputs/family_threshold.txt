@@ -1,0 +1,48 @@
+volumes of D_1, D_2, D_3: [q*(B*beta - C*gamma + C), A*alpha*q - C*gamma*p + C*gamma*q - C*q, q*(-A*alpha + A - B*beta + B)]
+denominator of det K-hat: p**3 (positive for p > 0)
+numerator: homogeneous of degree 3 in the masses A, B, C; 373 terms
+p=3.0   q_fam=1.4959053157863508857    p/(p-1)=1.5           gap=0.27298   percent  residual=8.9e-54  min Hessian eigenvalue=0.000284
+p=3.5   q_fam=1.3943447387116366797    p/(p-1)=1.4           gap=0.40395   percent  residual=5.8e-59  min Hessian eigenvalue=0.000441
+        gap / (p-2)^2 = 0.1795
+p=4.0   q_fam=1.3266095106370359337    p/(p-1)=1.333333333   gap=0.50429   percent  residual=1.2e-60  min Hessian eigenvalue=0.000569
+        gap / (p-2)^2 = 0.1261
+p=5.0   q_fam=1.2420484162568595695    p/(p-1)=1.25          gap=0.63613   percent  residual=2.1e-60  min Hessian eigenvalue=0.000756
+        gap / (p-2)^2 = 0.07068
+p=6.0   q_fam=1.1914882008617561987    p/(p-1)=1.2           gap=0.70932   percent  residual=5.3e-60  min Hessian eigenvalue=0.00088
+        gap / (p-2)^2 = 0.04433
+p=7.0   q_fam=1.1579324761713019112    p/(p-1)=1.166666667   gap=0.74864   percent  residual=1.3e-59  min Hessian eigenvalue=0.000968
+        gap / (p-2)^2 = 0.02995
+p=8.0   q_fam=1.13408206743471737      p/(p-1)=1.142857143   gap=0.76782   percent  residual=1.5e-59  min Hessian eigenvalue=0.00103
+        gap / (p-2)^2 = 0.02133
+p=9.0   q_fam=1.1162853591349669743    p/(p-1)=1.125         gap=0.77463   percent  residual=1.5e-59  min Hessian eigenvalue=0.00108
+        gap / (p-2)^2 = 0.01581
+p=10.0  q_fam=1.1025143922436379263    p/(p-1)=1.111111111   gap=0.7737    percent  residual=7.4e-60  min Hessian eigenvalue=0.00112
+        gap / (p-2)^2 = 0.01209
+p=11.0  q_fam=1.0915535491062460312    p/(p-1)=1.1           gap=0.76786   percent  residual=4.1e-59  min Hessian eigenvalue=0.00115
+        gap / (p-2)^2 = 0.00948
+p=12.0  q_fam=1.0826303106263901714    p/(p-1)=1.090909091   gap=0.75889   percent  residual=1.8e-59  min Hessian eigenvalue=0.00117
+        gap / (p-2)^2 = 0.007589
+p=15.0  q_fam=1.0636821331223235407    p/(p-1)=1.071428571   gap=0.723     percent  residual=6.7e-59  min Hessian eigenvalue=0.00121
+        gap / (p-2)^2 = 0.004278
+p=20.0  q_fam=1.0457089236300313099    p/(p-1)=1.052631579   gap=0.65765   percent  residual=7.7e-59  min Hessian eigenvalue=0.00124
+        gap / (p-2)^2 = 0.00203
+p=2.8   q_fam=1.5522597637468769746    p/(p-1)=1.555555556   gap=0.21187   percent  residual=1.6e-60  min Hessian eigenvalue=0.000215
+        gap / (p-2)^2 = 0.3311
+p=2.5   q_fam=1.6647541463151779813    p/(p-1)=1.666666667   gap=0.11475   percent  residual=1.9e-60  min Hessian eigenvalue=0.000113
+        gap / (p-2)^2 = 0.459
+p=2.2   q_fam=1.8328364070358853796    p/(p-1)=1.833333333   gap=0.027105  percent  residual=1.1e-57  min Hessian eigenvalue=2.57e-5
+        gap / (p-2)^2 = 0.6776
+p=2.1   q_fam=1.9089406875266190924    p/(p-1)=1.909090909   gap=0.0078687 percent  residual=1.9e-60  min Hessian eigenvalue=7.33e-6
+        gap / (p-2)^2 = 0.7869
+p=2.05  q_fam=1.9523393663783120878    p/(p-1)=1.952380952   gap=0.00213   percent  residual=4.0e-57  min Hessian eigenvalue=1.97e-6
+        gap / (p-2)^2 = 0.852
+
+Critical points used for the interior economies (rounded to 14 significant digits):
+p=3: A=0.87619650407996 B=0.099606638776791 alpha=0.74785047327237 beta=0.25214952672763 gamma=0.79540237083596 q_fam=1.4959053157864
+p=4: A=0.88566999955855 B=0.093473566426326 alpha=0.75479153420899 beta=0.24520846579101 gamma=0.73758667787076 q_fam=1.326609510637
+p=6: A=0.90279329415451 B=0.082608893914599 alpha=0.76775683852509 beta=0.23224316147491 gamma=0.66348320668943 q_fam=1.1914882008618
+
+Degree-9 polynomials (integer-relation search), checked at 110 digits:
+p=3: q_fam = 1.49590531578635088565472551612 ; Newton residual 1.75e-120 ; |P(q_fam)| / sum|c_i q^i| = 2.27e-113 ; irreducible over Q: True ; degree 9
+p=4: q_fam = 1.32660951063703593365706133979 ; Newton residual 7.31e-117 ; |P(q_fam)| / sum|c_i q^i| = 7.28e-113 ; irreducible over Q: True ; degree 9
+p=6: q_fam = 1.19148820086175619872637534399 ; Newton residual 6.35e-117 ; |P(q_fam)| / sum|c_i q^i| = 3.91e-113 ; irreducible over Q: True ; degree 9
