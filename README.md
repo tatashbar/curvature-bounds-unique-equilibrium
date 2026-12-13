@@ -1,8 +1,10 @@
 # Curvature Bounds for Unique Equilibrium with Separable Utilities: A Uniform Bound of Two and Sharp Frontiers for Two and Three Goods
 
-Tohid Atashbar. Version v1.0, 13 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.1, 13 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25142996 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25142997 .
+
+Version 1.1 adds a footnote to the title and four passages that point to the sequel, "Uniqueness of Equilibrium with Many Goods and One Highly Curved Good" (doi:10.5281/zenodo.25167256); no statement or proof has changed.
 
 ## What this is
 
