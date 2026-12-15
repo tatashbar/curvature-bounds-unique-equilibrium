@@ -99,8 +99,8 @@ his own AI modeling tool, Economic Modeling Studio ("The Studio"),
 https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The
 author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of
 verification. Under that direction the theorems, the certificate, the examples and the first version of the text
-and programs were obtained with Claude Fable 5.2; separate checks, also made with Claude Fable 5.2, went through
-the proofs, reran the programs, recomputed the exact data, searched for earlier work and led to corrections (the
+and programs were obtained with Claude Fable 5.2; separate checks, also made with Claude Fable 5.2, covered the
+proofs, the programs, the exact data and the credits to earlier work, and led to corrections (the
 exact bound on K_22 per unit of trade, the lemma on added goods, certified enclosures of the further equilibria of
 the four-good economy, the interior four-good economies with their data, corrected credits to earlier work, and
 corrected numbers and wording). The author has read the statements of the results and followed the overall
