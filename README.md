@@ -103,9 +103,7 @@ and programs were obtained with Claude Fable 5.2; separate checks, also made wit
 proofs, the programs, the exact data and the credits to earlier work, and led to corrections (the
 exact bound on K_22 per unit of trade, the lemma on added goods, certified enclosures of the further equilibria of
 the four-good economy, the interior four-good economies with their data, corrected credits to earlier work, and
-corrected numbers and wording). The author has read the statements of the results and followed the overall
-structure of the proofs, but has not checked every argument line by line. The line-by-line verification was
-delegated to separate AI-assisted checks of the arguments, with corrections where needed. The author is responsible
+corrected numbers and wording). The author is responsible
 for the content and for any errors. The results have not yet been peer reviewed. See the section of that name in
 the paper.
 
